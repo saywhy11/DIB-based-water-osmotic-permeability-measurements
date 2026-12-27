@@ -35,6 +35,7 @@ The intended repository layout includes an example TIFF and representative track
 ### Image analysis
 
 The tracking notebook compares two initial circle detectors on the same frames and radius range:
+<img width="1630" height="1086" alt="image" src="https://github.com/user-attachments/assets/9be558ff-71ab-4817-9110-aca1d97bae52" />
 
 | Method | Initial detection | Subsequent processing | Execution |
 |---|---|---|---|
@@ -46,6 +47,8 @@ The tracking notebook compares two initial circle detectors on the same frames a
 The automatic CPU Hough tracker excludes contact-facing arcs. Positive outward radial gradients select the dark-rim-to-bright-exterior transition; previous accepted circles guide the local search. Candidate pairs are rejected when exposed-boundary support or fit quality is insufficient. Failed frames remain missing; there is no interpolation or smoothing.
 
 The initial Hough detections in `hough_results` are retained as a baseline. Processed Hough tracks are generated independently by `track_hough_cpu`.
+<img width="1687" height="1125" alt="image" src="https://github.com/user-attachments/assets/6a979140-5e30-4f3d-96d6-65c917b49b10" />
+
 
 Detector agreement is not accuracy against ground truth. Boundary alignment and droplet identity require visual inspection. Recovery after a detection gap does not guarantee identity continuity.
 
@@ -145,6 +148,7 @@ Open `Osmotic permeability calculation.ipynb` and run its cells in order.
 Time is calculated from original `Frame` values relative to the first retained frame. Missing detections therefore do not compress elapsed time. Volume normalisation also uses the first retained frame, even when the fit begins later.
 
 Current concentration settings are `C0_MOL_PER_L = 0.2` and `WATER_MOLAR_VOLUME_L_PER_MOL = 18e-3`. Confirm that the concentration represents the effective osmotic driving force required by the model; any salt dissociation assumption must match the experiment.
+
 
 Units are:
 
