@@ -4,7 +4,7 @@
 
 <img src="assets/Pytorch_convol_processed_10x.gif" width="480" alt="PyTorch convolution 10x speed">
 
-Two Jupyter notebooks for tracking a pair of contacting droplets in time-lapse TIFF images and estimating osmotic water permeability from their geometry.
+Two Jupyter notebooks for tracking volume change of a pair of droplets in a DIB (droplet interface bilayer ) with an imposed osmotic gradient. Time-lapse TIFF images are processed with imaging analysis and osmotic water permeability is estimated from volume change versus time.
 
 **Author:** Yu Cheng  
 **Development environment:** Imperial College London HPC JupyterLab
@@ -27,6 +27,7 @@ The intended repository layout includes an example TIFF and representative track
     ├── Hough_processed_refined.mp4
     ├── Hough_processed_unrefined.mp4
     └── Pytorch_convol_processed.mp4
+└── assets/
 ```
 
 `data/example.tif` is the example input stack to be included with the repository. `outputs/` contains representative pandas tracking tables and videos for the same dataset, including refined and unrefined Hough results for comparison. These filenames reflect the planned example contents; some baseline outputs require separate export rather than being generated automatically by the current default run.
