@@ -2,6 +2,7 @@
 
 <img width="1500" height="521" alt="image" src="https://github.com/user-attachments/assets/d9dab819-a836-4758-af24-1c8221b043aa" />
 
+<img src="assets/Pytorch_convol_processed_10x.gif" width="480" alt="PyTorch convolution 10x speed">
 
 Two Jupyter notebooks for tracking a pair of contacting droplets in time-lapse TIFF images and estimating osmotic water permeability from their geometry.
 
